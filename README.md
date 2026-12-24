@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+### Hey, I'm Dorra 🛠️
+
+My GitHub is my workshop. I'm mostly here to build things, break things, and learn along the way.
+
+Outside of code, you can find me writing on [Medium](https://medium.com/@DorraJaouadBlog) or hanging out on [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE-HERE).
+
 <!--
 **DorraJaouad/DorraJaouad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
